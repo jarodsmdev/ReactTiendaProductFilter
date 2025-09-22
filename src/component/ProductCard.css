@@ -1,0 +1,36 @@
+.product-card{
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 10px;
+  box-shadow: 5px 5px 8px rgba(250, 248, 248, 0.2);
+  transition: transform 0.2s;
+  max-width: 300px;
+  min-width: 250px;
+
+}
+
+.product-card:hover{
+  transform: translateY(-5px);
+  cursor: pointer;
+}
+
+.product-name{
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.product-price{
+  font-weight: bold;
+  color: #007bff;
+}
+
+.add-to-cart{
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin-top: 10px;
+  cursor: pointer;
+}
